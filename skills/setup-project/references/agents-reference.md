@@ -5,6 +5,7 @@
 - Before acting, read the applicable repository and directory instructions using the routes below. Inspect affected code, tests, and configuration before editing. Stay within scope and preserve unrelated changes.
 - Resolve material conflicts before proceeding and record assumptions that affect the result. Respect approvals, access controls, and repository protections. Keep credentials and private data out of code, commits, logs, and issue or PR text.
 - Run applicable checks and report what passed, failed, or could not run.
+- Use the [Repository structure](#repository-structure) section to identify the directories, entry points, tests, and configuration relevant to the task. Verify the paths in the current checkout and inspect the repository directly if the section is empty or incomplete. Leave the section for the developer to populate and maintain manually.
 - Assign one agent per issue and one issue per agent per task. The assigned agent owns the branch, worktree, commits, and PR. Give each agent the issue, context, required reading, expected output, and approval boundaries. Coordinate dependencies and merge order.
 - Push the issue branch to the configured GitHub remote and open its PR. Opening the PR ends the assignment. Use the repository's follow-up process for review, merge, and post-PR changes.
 - After opening the PR, use the issue handoff guide to update only the assigned issue's entry in the shared `PROJECT_STATE.md`. Verify that the update is visible outside the issue worktree before local cleanup. Follow the Git conventions, preserve the remote PR branch, and report the PR URL and cleanup status. If PR creation or the shared update is blocked, keep the local branch and worktree and report the blocker.
@@ -28,6 +29,8 @@ Read the sources that exist and apply to the work. If a decision depends on info
 | Confirming the active feature's behavior and acceptance criteria | [feature/SPEC.md](feature/SPEC.md) |
 | Planning, classifying, or picking up an active feature issue | [feature/TASK.md](feature/TASK.md) |
 | Resuming the active feature or handing off work | [feature/HANDOFF.md](feature/HANDOFF.md) |
+
+## Repository structure
 
 ## Required instruction routes
 

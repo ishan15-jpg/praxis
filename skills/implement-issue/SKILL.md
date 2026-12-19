@@ -15,7 +15,7 @@ Each agent reads applicable `AGENTS.md` files and follows their routes. Read and
 
 - Check assignments, branches, worktrees, and PRs before editing. Confirm one owner. Resume your assignment if safe. Preserve others’ work and ownership unless transfer is agreed.
 
-- Confirm approval before its named action. Request required human intervention and verify its result before crossing that gate. Continue permitted independent work. Agent-only tasks follow project rules. Resolve material scope, ownership, prerequisite, or gate conflicts before affected work.
+- Use the issue's classification to identify task-specific gates. Confirm approval before the named task action. Request required human intervention and verify its result before crossing that gate. Continue permitted independent work. Apply repository-wide publishing and merging permissions to every issue, including agent-only issues. Resolve material scope, ownership, prerequisite, or gate conflicts before affected work.
 
 ## Implement the issue
 
@@ -27,13 +27,13 @@ Run the focused checks used for implementation and review the diff against the a
 
 ## Pass independent verification
 
-Assign an independent agent that did not implement the issue to run [verify-issue](../verify-issue/SKILL.md). Provide the repository, issue and acceptance criteria, relevant spec and instruction paths, exact candidate commit, intended base ref and commit, project check commands, and evidence for any prerequisites or approval gates. Let the verifier inspect the candidate and collect its own evidence. In coordinated mode, ask the coordinator to assign the verifier if the implementation agent cannot delegate directly. If neither you nor an available coordinator can delegate, give the developer the same inputs so they can run the verifier in a separate agent session, then wait for its verdict.
+Fill out the [verification handoff template](../verify-issue/references/verification-handoff.md) and send it to an independent agent that did not implement the issue to run [verify-issue](../verify-issue/SKILL.md). In coordinated mode, send the same handoff through the coordinator if you cannot delegate directly. If neither can delegate, give the developer the completed handoff for a separate agent session and wait for its verdict.
 
-Require an explicit **pass** for the exact candidate and intended base. On **fail**, fix the reported issue and resubmit the revised commit for the full pipeline. On **blocked**, resolve the missing prerequisite or report what is needed to resume. If a separate verifier or a matching verdict is unavailable, keep the branch and worktree and report the blocker. Implementation checks cannot substitute for the verifier's pass.
+Require a completed [verification result](../verify-issue/references/verification-result.md) from the independent verifier. Proceed only on **Pass** with evidence and confirmed identifiers matching the repository, issue, candidate SHA, and intended base ref and SHA. On **Fail**, use the reproduction evidence to fix the issue and send a refreshed handoff for the full pipeline. On **Blocked**, resolve the named blocker or report what is needed to resume. If a separate verifier or a matching verdict is unavailable, keep the branch and worktree and report the blocker. Implementation checks cannot substitute for the verifier's pass.
 
 ## Publish the verified candidate
 
-With authorization, push the verified commit. Immediately before opening a PR, confirm the remote head matches the passed candidate and the intended base branch still points to the checked base commit. If either differs, resolve the change and obtain a fresh pass. Open one PR with the issue link, verification evidence, and merge prerequisites. Verify head, base, and URL. Before retrying uncertain creation, look up the exact head and base. Reuse a match. Opening ends the assignment. Use the repository’s follow-up process for authorized review, revisions, retargeting, and merge.
+Apply the repository's publishing permissions before pushing the verified commit or opening a PR. Immediately before opening, confirm the remote head matches the passed candidate and the intended base branch still points to the checked base commit. If either differs, resolve the change and obtain a fresh pass. Open one PR with the issue link, verification evidence, and merge prerequisites. Verify head, base, and URL. Before retrying uncertain creation, look up the exact head and base. Reuse a match. Opening ends the assignment. Use the repository’s follow-up process for authorized review, revisions, retargeting, and merge. Apply the repository's merge permissions before merging.
 
 ## Handoff and cleanup
 

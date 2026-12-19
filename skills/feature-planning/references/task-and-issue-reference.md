@@ -11,11 +11,11 @@ Record the feature ID and a link to its approved spec at the top of `TASK.md`. I
 - **Prerequisites** [Task IDs or issue links and the condition for starting, if any]
 - **Shared work** [Expected overlap, owning task, and required merge order, if any]
 - **Classification** [Agent-only, Human approval, or Minimal human intervention]
-- **Human action** [Exact action, timing, and independent work allowed while waiting, if applicable]
+- **Human action** [Task-specific decision or action, timing, and independent work allowed while waiting, if applicable]
 - **Issue** [Pending or verified GitHub issue link]
 ```
 
-Check that every approved acceptance criterion is accounted for, the dependency graph has no cycles, and overlapping work has an owner. One task can cover several criteria if they form one reviewable outcome. Keep each task ID unique within its feature and stable across reorderings and wording changes.
+Check that every approved acceptance criterion is accounted for, the dependency graph has no cycles, and overlapping work has an owner. One task can cover several criteria if they form one reviewable outcome. Keep each task ID unique within its feature and stable across reorderings and wording changes. Apply publishing and merging permissions through the repository's Git conventions for every issue. The human-action field records gates specific to the task.
 
 ## File or resume approved issues
 
