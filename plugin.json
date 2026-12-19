@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "praxis",
+  "version": "0.1.0",
+  "description": "Eight skills for setting up software projects, defining requirements, choosing an architecture and tech stack, planning sprints and features, and implementing and verifying GitHub issues.",
+  "author": {
+    "name": "Ishan Dewangan"
+  },
+  "license": "MIT",
+  "keywords": ["software development", "project planning", "architecture", "github", "issue verification"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Praxis",
+        "shortDescription": "Plan, build, and verify code",
+        "longDescription": "Praxis guides developers from project setup and product requirements through architecture and technology decisions. Plan a sprint, break a feature into GitHub issues, implement an issue through pull request handoff, and independently verify the candidate commit before opening the pull request.",
+        "developerName": "Ishan Dewangan",
+        "category": "Productivity",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}

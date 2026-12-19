@@ -1,0 +1,12 @@
+{
+  "name": "praxis",
+  "displayName": "Praxis",
+  "version": "0.1.0",
+  "description": "Eight skills for setting up software projects, defining requirements, choosing an architecture and tech stack, planning sprints and features, and implementing and verifying GitHub issues.",
+  "author": {
+    "name": "Ishan Dewangan"
+  },
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "keywords": ["software development", "project planning", "architecture", "github", "issue verification"]
+}
