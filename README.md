@@ -4,23 +4,64 @@ Praxis bundles eight software development skills for Codex and Claude Code. Use 
 
 ## Install Praxis
 
-Install Praxis once per machine for the coding agent you use. Then start a new session in any project you want to work on.
+Install Praxis directly from GitHub for Codex or Claude Code. The commands below use the [`v0.1.0` tag](https://github.com/ishan15-jpg/praxis/tree/v0.1.0).
 
 ### Codex
 
+#### User scope
+
+Run these commands once to use Praxis across your local projects.
+
 ```sh
-codex plugin marketplace add ishan15-jpg/praxis
+codex plugin marketplace add ishan15-jpg/praxis --ref v0.1.0
 codex plugin add praxis@ishan-praxis
 ```
+
+#### Project scope
+
+Run the install commands above once to put Praxis in your local Codex plugin cache. In `~/.codex/config.toml`, set the existing Praxis entry to disabled by default.
+
+```toml
+[plugins."praxis@ishan-praxis"]
+enabled = false
+```
+
+In the target repository's `.codex/config.toml`, enable Praxis for that repository.
+
+```toml
+[plugins."praxis@ishan-praxis"]
+enabled = true
+```
+
+Open the repository as a trusted project and start a new Codex session. You can commit the project config so collaborators inherit the setting after they install Praxis on their machines. See [Codex project plugin settings](https://developers.openai.com/plugins/build/plugins#enable-or-disable-a-plugin-for-a-repo).
 
 Ask Codex to use one of the skills below, for example, “Use the Praxis `setup-project` skill to set up this repository.”
 
 ### Claude Code
 
+Register the marketplace once, then choose an install scope.
+
 ```sh
-claude plugin marketplace add ishan15-jpg/praxis
+claude plugin marketplace add ishan15-jpg/praxis@v0.1.0
+```
+
+#### User scope
+
+Install Praxis for all your local projects.
+
+```sh
 claude plugin install praxis@ishan-praxis --scope user
 ```
+
+#### Project scope
+
+Run this from the target repository's root.
+
+```sh
+claude plugin install praxis@ishan-praxis --scope project
+```
+
+Commit `.claude/settings.json` to share the project setting. Each collaborator registers the marketplace and runs the project install command in their own checkout. To enable Praxis in just your checkout, use `--scope local` instead. See [Claude Code install scopes](https://code.claude.com/docs/en/plugins/install#choose-an-install-scope).
 
 Use `/praxis:setup-project` to set up project conventions, or select another Praxis skill from the command menu.
 
