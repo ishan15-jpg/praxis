@@ -7,6 +7,8 @@
     "name": "Ishan Dewangan"
   },
   "license": "MIT",
+  "homepage": "https://github.com/ishan15-jpg/praxis",
+  "repository": "https://github.com/ishan15-jpg/praxis",
   "keywords": ["software development", "project planning", "architecture", "github", "issue verification"],
   "extensions": {
     "com.openai": {
@@ -16,6 +18,13 @@
         "longDescription": "Praxis guides developers from project setup and product requirements through architecture and technology decisions. Plan a sprint, break a feature into GitHub issues, implement an issue through pull request handoff, and independently verify the candidate commit before opening the pull request.",
         "developerName": "Ishan Dewangan",
         "category": "Productivity",
+        "supportURL": "https://github.com/ishan15-jpg/praxis/issues",
+        "privacyPolicyURL": "https://github.com/ishan15-jpg/praxis/blob/main/PRIVACY.md",
+        "defaultPrompt": [
+          "Set up this repository for coding agents.",
+          "Help me plan the next sprint for this repository.",
+          "Verify this issue's candidate commit before I open a pull request."
+        ],
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png"
       }

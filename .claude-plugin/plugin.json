@@ -7,6 +7,10 @@
     "name": "Ishan Dewangan"
   },
   "license": "MIT",
+  "homepage": "https://github.com/ishan15-jpg/praxis",
+  "repository": "https://github.com/ishan15-jpg/praxis",
+  "supportUrl": "https://github.com/ishan15-jpg/praxis/issues",
+  "privacyPolicyUrl": "https://github.com/ishan15-jpg/praxis/blob/main/PRIVACY.md",
   "icon": "./assets/icon.png",
   "keywords": ["software development", "project planning", "architecture", "github", "issue verification"]
 }

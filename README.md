@@ -4,7 +4,7 @@ Praxis bundles eight software development skills for Codex and Claude Code. Use 
 
 ## Install Praxis
 
-Install Praxis once per machine for the coding agent you use. Then start a new session in any project you want to work on. The GitHub account used to install needs read access while the repository is private.
+Install Praxis once per machine for the coding agent you use. Then start a new session in any project you want to work on.
 
 ### Codex
 
@@ -38,6 +38,10 @@ Use `/praxis:setup-project` to set up project conventions, or select another Pra
 | `verify-issue` | Independently check an issue's candidate commit before opening a pull request. |
 
 Run the skills from the repository you want to work on. For workflows that read or update GitHub issues and pull requests, configure GitHub access for that repository.
+
+## Support and privacy
+
+Report problems or ask questions in [GitHub Issues](https://github.com/ishan15-jpg/praxis/issues). See the [privacy policy](PRIVACY.md) for how Praxis uses project data.
 
 ## License
 
