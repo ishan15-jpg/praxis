@@ -1,0 +1,14 @@
+{
+  "name": "ishan-praxis",
+  "description": "Praxis software development skills for Claude Code and Codex.",
+  "owner": {
+    "name": "Ishan Dewangan"
+  },
+  "plugins": [
+    {
+      "name": "praxis",
+      "source": "./",
+      "category": "Productivity"
+    }
+  ]
+}

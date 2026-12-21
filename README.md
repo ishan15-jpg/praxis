@@ -2,17 +2,27 @@
 
 Praxis bundles eight software development skills for Codex and Claude Code. Use them to set up a repository for coding agents, turn an idea into approved requirements and architecture decisions, plan a sprint or feature, and take GitHub issues through implementation and independent verification.
 
-## Load the plugin
+## Install Praxis
 
-**Claude Code.** From your project directory, start Claude Code with the path to your Praxis checkout.
+Install Praxis once per machine for the coding agent you use. Then start a new session in any project you want to work on. The GitHub account used to install needs read access while the repository is private.
+
+### Codex
 
 ```sh
-claude --plugin-dir /path/to/ishan-skills
+codex plugin marketplace add ishan15-jpg/praxis
+codex plugin add praxis@ishan-praxis
 ```
 
-For example, use `/praxis:setup-project` to set up project conventions.
+Ask Codex to use one of the skills below, for example, “Use the Praxis `setup-project` skill to set up this repository.”
 
-**Codex.** Add the Praxis checkout to a local marketplace that you use with Codex. Point the catalog entry at this repository's plugin root and use `praxis` as the plugin name. Install Praxis from that marketplace, then ask Codex to use one of the skills below. See the [Codex local marketplace setup guide](https://developers.openai.com/plugins/build/plugins#install-a-local-plugin-manually).
+### Claude Code
+
+```sh
+claude plugin marketplace add ishan15-jpg/praxis
+claude plugin install praxis@ishan-praxis --scope user
+```
+
+Use `/praxis:setup-project` to set up project conventions, or select another Praxis skill from the command menu.
 
 ## Skills
 
