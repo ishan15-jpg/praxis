@@ -32,6 +32,11 @@ Read the sources that exist and apply to the work. If a decision depends on info
 
 ## Repository structure
 
+Repository structure of the project, managed by the developer
+```md
+project-repo/
+```
+
 ## Required instruction routes
 
 Read each applicable instruction file before taking the corresponding action.
