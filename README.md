@@ -65,6 +65,89 @@ Commit `.claude/settings.json` to share the project setting. Each collaborator r
 
 Use `/praxis:setup-project` to set up project conventions, or select another Praxis skill from the command menu.
 
+## Recommended Workflow
+
+Praxis provides a structured workflow for taking a project from an initial idea to a verified pull request. Each skill builds on the decisions and artifacts produced by the preceding steps.
+
+Follow the workflow below when starting a new project.
+
+> [!NOTE]
+> The diagram uses `sprint-planning`, the name on `main`. If you installed the [`v0.1.0` release](https://github.com/ishan15-jpg/praxis/tree/v0.1.0) using the commands above, use `sprint-planning-condensed` for the same step.
+
+```mermaid
+flowchart TD
+    A["<b>1. setup-project</b><br/>Initialize repository conventions,<br/>agent instructions and shared project state."]
+
+    B["<b>2. problem-planning</b><br/>Define the problem, requirements and<br/>scope in docs/PRD.md."]
+
+    C["<b>3. technical-discussion</b><br/>Evaluate architecture options and<br/>document design decisions and trade-offs."]
+
+    D["<b>4. technology-discussion</b><br/>Select languages, frameworks and databases.<br/>Document choices in docs/TECH_STACK.md."]
+
+    E["<b>5. sprint-planning</b><br/>Define sprint goals, deliverables and<br/>milestones in ROADMAP.md."]
+
+    F["<b>6. feature-planning</b><br/>Break down features into specifications,<br/>reviewable tasks and GitHub issues."]
+
+    G["<b>7. implement-issue</b><br/>Implement an approved GitHub issue,<br/>run checks and prepare a candidate commit."]
+
+    H["<b>8. verify-issue</b><br/>Independently review the implementation<br/>against requirements and quality checks."]
+
+    I{"Verification<br/>verdict"}
+
+    J["<b>Submit Pull Request</b><br/>Open the PR and complete the handoff."]
+
+    K["<b>Resolve the blocker</b><br/>Address the missing prerequisite,<br/>then retry independent verification."]
+
+    subgraph S1["Project Setup"]
+        A
+    end
+
+    subgraph S2["Requirements and Design"]
+        B --> C --> D
+    end
+
+    subgraph S3["Planning"]
+        E --> F
+    end
+
+    subgraph S4["Implementation and Verification"]
+        G --> H --> I
+        I -->|Fail| G
+        I -->|Blocked| K --> H
+        I -->|Pass| J
+    end
+
+    A --> B
+    D --> E
+    F --> G
+
+    classDef setup fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
+    classDef design fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
+    classDef planning fill:#FEF3C7,stroke:#D97706,color:#78350F
+    classDef execution fill:#DCFCE7,stroke:#16A34A,color:#14532D
+    classDef decision fill:#FFEDD5,stroke:#EA580C,color:#7C2D12
+    classDef complete fill:#CCFBF1,stroke:#0D9488,color:#134E4A
+
+    class A setup
+    class B,C,D design
+    class E,F planning
+    class G,H execution
+    class I decision
+    class J complete
+    class K decision
+```
+
+### How to follow the workflow
+
+- **New projects** — Start with `setup-project` and follow the workflow sequentially.
+- **Existing projects** — Start from the earliest applicable skill, provided its prerequisites are satisfied.
+- **New features** — Revisit `problem-planning` when introducing new requirements or changing existing scope.
+- **Subsequent sprints** — Resume from `sprint-planning` and repeat the planning and implementation cycle.
+- **Individual issues** — Invoke `implement-issue` directly when an approved, implementation-ready GitHub issue already exists.
+
+> [!IMPORTANT]
+> `verify-issue` runs in an independent agent session. The implementing agent must obtain a passing verification verdict for the candidate commit before submitting a pull request. Failed checks require corrections and fresh verification. Blocked checks must be resolved before proceeding.
+
 ## Skills
 
 | Skill | What it does |
