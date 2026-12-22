@@ -24,11 +24,11 @@ Read the sources that exist and apply to the work. If a decision depends on info
 | Changing a component boundary, integration, or data flow | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | Choosing or changing dependencies, tools, or runtimes | [TECH_STACK.md](docs/TECH_STACK.md) |
 | Revisiting an architectural decision | The relevant record under [adr/](adr/) |
-| Checking priorities, milestones, or delivery order | [ROADMAP.md](ROADMAP.md) |
+| Checking priorities, milestones, or delivery order | [docs/ROADMAP.md](docs/ROADMAP.md) |
 | Checking current project status, active work, or blockers, and recording the PR handoff before cleanup | [PROJECT_STATE.md](.agents/PROJECT_STATE.md) |
-| Confirming the active feature's behavior and acceptance criteria | [feature/SPEC.md](feature/SPEC.md) |
-| Planning, classifying, or picking up an active feature issue | [feature/TASK.md](feature/TASK.md) |
-| Resuming the active feature or handing off work | [feature/HANDOFF.md](feature/HANDOFF.md) |
+| Confirming the active feature's behavior and acceptance criteria | [docs/feature/SPEC.md](docs/feature/SPEC.md) |
+| Planning, classifying, or picking up an active feature issue | [docs/feature/TASK.md](docs/feature/TASK.md) |
+| Resuming the active feature or handing off work | [docs/feature/HANDOFF.md](docs/feature/HANDOFF.md) |
 
 ## Repository structure
 

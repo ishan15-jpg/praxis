@@ -1,6 +1,6 @@
 # Roadmap template
 
-Use the structure below for a new `ROADMAP.md`. Adapt it to an existing roadmap's structure and preserve material outside the agreed update. Replace bracketed prompts and sample rows. Include optional sections and dates only where they convey actual decisions or outcomes. Use links relative to the roadmap for repository documents and direct links for remote issues or PRs.
+Use the structure below for a new `docs/ROADMAP.md`. Adapt it to an existing roadmap's structure and preserve material outside the agreed update. Replace bracketed prompts and sample rows. Include optional sections and dates only where they convey actual decisions or outcomes. Use links relative to the roadmap for repository documents and direct links for remote issues or PRs.
 
 ```markdown
 # Roadmap

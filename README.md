@@ -4,7 +4,7 @@ Praxis bundles eight software development skills for Codex and Claude Code. Use 
 
 ## Install Praxis
 
-Install Praxis directly from GitHub for Codex or Claude Code. The commands below use the [`v0.1.1` tag](https://github.com/ishan15-jpg/praxis/tree/v0.1.1).
+Install Praxis directly from GitHub for Codex or Claude Code. The commands below use the [`v0.1.2` tag](https://github.com/ishan15-jpg/praxis/tree/v0.1.2).
 
 ### Codex
 
@@ -13,7 +13,7 @@ Install Praxis directly from GitHub for Codex or Claude Code. The commands below
 Run these commands once to use Praxis across your local projects.
 
 ```sh
-codex plugin marketplace add ishan15-jpg/praxis --ref v0.1.1
+codex plugin marketplace add ishan15-jpg/praxis --ref v0.1.2
 codex plugin add praxis@ishan-praxis
 ```
 
@@ -42,7 +42,7 @@ Ask Codex to use one of the skills below, for example, “Use the Praxis `setup-
 Register the marketplace once, then choose an install scope.
 
 ```sh
-claude plugin marketplace add ishan15-jpg/praxis@v0.1.1
+claude plugin marketplace add ishan15-jpg/praxis@v0.1.2
 ```
 
 #### User scope
@@ -72,7 +72,7 @@ Praxis provides a structured workflow for taking a project from an initial idea 
 Follow the workflow below when starting a new project.
 
 > [!NOTE]
-> The diagram uses `sprint-planning`, the name in `v0.1.1`. If you still use [`v0.1.0`](https://github.com/ishan15-jpg/praxis/tree/v0.1.0), invoke `sprint-planning-condensed` for the same step.
+> The diagram uses `sprint-planning`, the name in `v0.1.2`. If you still use [`v0.1.0`](https://github.com/ishan15-jpg/praxis/tree/v0.1.0), invoke `sprint-planning-condensed` for the same step.
 
 ```mermaid
 flowchart TD
@@ -84,7 +84,7 @@ flowchart TD
 
     D["<b>4. technology-discussion</b><br/>Select languages, frameworks and databases.<br/>Document choices in docs/TECH_STACK.md."]
 
-    E["<b>5. sprint-planning</b><br/>Define sprint goals, deliverables and<br/>milestones in ROADMAP.md."]
+    E["<b>5. sprint-planning</b><br/>Define sprint goals, deliverables and<br/>milestones in docs/ROADMAP.md."]
 
     F["<b>6. feature-planning</b><br/>Break down features into specifications,<br/>reviewable tasks and GitHub issues."]
 
@@ -156,7 +156,7 @@ flowchart TD
 | `problem-planning` | Define an idea or feature and capture approved requirements in `docs/PRD.md`. |
 | `technical-discussion` | Compare architecture options and document decisions and trade-offs. |
 | `technology-discussion` | Choose languages, frameworks, and databases, and record the decisions in `docs/TECH_STACK.md` and ADRs as needed. |
-| `sprint-planning` | Agree on a sprint goal and milestones for a feature or bug fix, then record the plan in `ROADMAP.md`. |
+| `sprint-planning` | Agree on a sprint goal and milestones for a feature or bug fix, then record the plan in `docs/ROADMAP.md`. |
 | `feature-planning` | Turn an agreed sprint commitment into a spec, reviewable tasks, and approved GitHub issues. |
 | `implement-issue` | Implement a GitHub issue through pull request and handoff, or coordinate ready issues for an active feature. |
 | `verify-issue` | Independently check an issue's candidate commit before opening a pull request. |
