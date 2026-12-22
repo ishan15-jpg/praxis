@@ -1,7 +1,7 @@
 {
   "name": "praxis",
   "displayName": "Praxis",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Eight skills for setting up software projects, defining requirements, choosing an architecture and tech stack, planning sprints and features, and implementing and verifying GitHub issues.",
   "author": {
     "name": "Ishan Dewangan"
