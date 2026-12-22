@@ -21,10 +21,10 @@ Read the sources that exist and apply to the work. If a decision depends on info
 | When | Read |
 | --- | --- |
 | Confirming the problem, intended users, scope, or acceptance criteria | [PRD.md](docs/PRD.md) |
-| Changing a component boundary, integration, or data flow | [ARCHITECTURE.md](ARCHITECTURE.md) |
+| Changing a component boundary, integration, or data flow | [ARCHITECTURE.md](docs/ARCHITECTURE.md) |
 | Choosing or changing dependencies, tools, or runtimes | [TECH_STACK.md](docs/TECH_STACK.md) |
-| Revisiting an architectural decision | The relevant record under [adr/](adr/) |
-| Checking priorities, milestones, or delivery order | [docs/ROADMAP.md](docs/ROADMAP.md) |
+| Revisiting an architectural decision | The relevant record under [adr/](docs/adr/) |
+| Checking priorities, milestones, or delivery order | [ROADMAP.md](docs/ROADMAP.md) |
 | Checking current project status, active work, or blockers, and recording the PR handoff before cleanup | [PROJECT_STATE.md](.agents/PROJECT_STATE.md) |
 | Confirming the active feature's behavior and acceptance criteria | [docs/feature/SPEC.md](docs/feature/SPEC.md) |
 | Planning, classifying, or picking up an active feature issue | [docs/feature/TASK.md](docs/feature/TASK.md) |

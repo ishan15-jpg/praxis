@@ -23,7 +23,7 @@ Summarize the alternatives in chat and recommend the simplest option that meets 
 
 After the developer explicitly chooses a technology, write an ADR when the choice creates a lasting constraint for implementation or operations, or would be costly to reverse. For example, choosing a document database over a relational database can affect how the project queries data, handles transactions, and migrates later. Record routine or easily reversible choices in the stack summary.
 
-Save the ADR under the repository's root `adr/` directory using the existing naming convention or the next available `NNNN-short-title.md`. Record the requirements and constraints that drove the choice, the alternatives considered, why the developer chose the option, the trade-offs they accepted, and any agreed conditions for revisiting it. Link relevant approved requirements and decisions. Reuse an existing ADR if it already records the same choice. If the choice supersedes an earlier ADR, preserve that record and link to it.
+Save the ADR under the repository's `docs/adr/` directory using the existing naming convention or the next available `NNNN-short-title.md`. Create the directory if needed. Record the requirements and constraints that drove the choice, the alternatives considered, why the developer chose the option, the trade-offs they accepted, and any agreed conditions for revisiting it. Link relevant approved requirements and decisions. Reuse an existing ADR if it already records the same choice. If the choice supersedes an earlier ADR, preserve that record and link to it.
 
 ## Summarize the technology stack
 
@@ -33,4 +33,4 @@ When the developer wraps up or asks to capture the current discussion, read the 
 - For an existing document, read it first. Update matching rows for the same technology and purpose in place, and add rows for newly discussed options. Preserve existing entries, rationale, decision links, and unrelated content.
 - Record the developer's rationale and accepted trade-offs for selected options. Link any corresponding ADR from the option's conclusion using a relative path. Capture open choices and any design dependencies that affect them.
 
-Report the path to `docs/TECH_STACK.md`, any technology ADRs written, and open questions for the developer or the architecture agent. If writes are blocked, show the proposed documents in chat and mark the saves as pending. Limit the work to discussion, read-only research, the stack summary, and technology ADRs. Leave `ARCHITECTURE.md` and system design decisions to the architecture workflow.
+Report the path to `docs/TECH_STACK.md`, any technology ADRs written, and open questions for the developer or the architecture agent. If writes are blocked, show the proposed documents in chat and mark the saves as pending. Limit the work to discussion, read-only research, the stack summary, and technology ADRs. Leave `docs/ARCHITECTURE.md` and system design decisions to the architecture workflow.

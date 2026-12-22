@@ -23,7 +23,7 @@ When updating a summary that has a separate ADR column, keep its links in the co
 
 ## Status guide
 
-- **Selected** — The developer explicitly chose the option. Summarize their rationale and any accepted trade-off. If an ADR records the choice, link it in the conclusion using a relative link such as `[ADR 0001](../adr/0001-database-type.md)`.
+- **Selected** — The developer explicitly chose the option. Summarize their rationale and any accepted trade-off. If an ADR records the choice, link it in the conclusion using a relative link such as `[ADR 0001](adr/0001-database-type.md)`.
 - **Ruled out** — The discussion eliminated the option. Record the deciding constraint, incompatibility, or trade-off.
 - **Deferred** — The developer put the choice or adoption off. Record the condition or milestone for revisiting it, if agreed.
 - **Still undecided** — The choice remains open. Record what needs to be resolved or confirmed before the developer chooses. If it depends on a design question, state the question for the architecture agent and how its answer affects the options.

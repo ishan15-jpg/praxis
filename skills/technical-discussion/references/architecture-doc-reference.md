@@ -2,7 +2,7 @@
 
 Use all six sections below for each handoff. In an existing document, use equivalent sections and preserve unrelated content. Fill them from the approved PRD, confirmed decisions, and existing architecture. Keep unresolved choices in open questions and mark inapplicable sections briefly.
 
-Use relative repository links. Cite the relevant ADR in the same paragraph, bullet, or table row every time a decision or accepted trade-off appears. List each relevant ADR once in the decision index.
+Document routine design choices in the relevant sections. When an ADR exists for a decision or trade-off, summarize its design implication and link to the ADR in the same paragraph, bullet, or table row. Use relative repository links and list each relevant ADR once in the decision index.
 
 ---
 
@@ -34,6 +34,6 @@ Use relative repository links. Cite the relevant ADR in the same paragraph, bull
 
 ## 6. Decisions and open questions
 
-- **Decision index** — [Link each ADR and summarize the confirmed choice and its design implication.]
+- **Decision index** - [Link each relevant ADR and summarize its design implication. If there are none, state that briefly.]
 - **Assumptions and risks** — [State what could change the design, the impact, and agreed checks or mitigations.]
 - **Open questions** — [List unresolved choices or gaps, their impact, implementation blockers, and agreed next steps. State when there are no known blockers.]
