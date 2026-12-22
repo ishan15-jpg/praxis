@@ -73,7 +73,7 @@ Use `/praxis:setup-project` to set up project conventions, or select another Pra
 | `problem-planning` | Define an idea or feature and capture approved requirements in `docs/PRD.md`. |
 | `technical-discussion` | Compare architecture options and document decisions and trade-offs. |
 | `technology-discussion` | Choose languages, frameworks, and databases, and record the decisions in `docs/TECH_STACK.md` and ADRs as needed. |
-| `spring-planning` | Agree on a sprint goal and milestones for a feature or bug fix, then record the plan in `ROADMAP.md`. |
+| `sprint-planning` | Agree on a sprint goal and milestones for a feature or bug fix, then record the plan in `ROADMAP.md`. |
 | `feature-planning` | Turn an agreed sprint commitment into a spec, reviewable tasks, and approved GitHub issues. |
 | `implement-issue` | Implement a GitHub issue through pull request and handoff, or coordinate ready issues for an active feature. |
 | `verify-issue` | Independently check an issue's candidate commit before opening a pull request. |

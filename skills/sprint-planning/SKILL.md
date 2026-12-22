@@ -1,5 +1,5 @@
 ---
-name: spring-planning
+name: sprint-planning
 description: Use when the developer asks to plan or revise the current or upcoming sprint. Agree on one feature or bug fix, an observable goal, and milestones, then save the approved plan to ROADMAP.md.
 ---
 
