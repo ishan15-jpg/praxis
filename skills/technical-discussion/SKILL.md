@@ -9,6 +9,8 @@ Work as the developer's engineering pair. Challenge assumptions, propose alterna
 
 Read the repository's `docs/PRD.md` first. Inspect existing `docs/ARCHITECTURE.md`, ADRs in `docs/adr/`, and code only as needed for the current design question. Raise a missing PRD, unclear approval, or blocking conflict with the developer before settling the affected design. Route product changes through [Problem planning](../problem-planning/SKILL.md) and use the approved revision.
 
+If the project still keeps its architecture document at the repository root, read it when `docs/ARCHITECTURE.md` is absent. Carry forward relevant approved decisions and update their relative links in the new document. Preserve the original document.
+
 ## Discuss the design in four phases
 
 Follow the phases in order and carry confirmed decisions forward. Use the decision loop below within each phase. For a small project, cover multiple phases in one exchange when the decisions are clear. Defer open questions that can wait and record when they need answers. Resolve questions that would invalidate the design before closing the affected phase.
