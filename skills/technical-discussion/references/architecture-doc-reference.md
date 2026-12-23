@@ -12,17 +12,17 @@ Document routine design choices in the relevant sections. When an ADR exists for
 
 [Link the PRD. Summarize the outcome, chosen design, constraints, system boundary, capabilities, exclusions, and deferrals. Describe relevant current behavior and what changes.]
 
-## 2. System design and flows
+## 2. High-level design and flows
 
 [Describe components and external systems, their responsibilities, ownership, and dependencies. Name agreed technologies and modules reused or changed. Trace each main flow from actor or event to outcome, including component actions, data movement and storage, failures, and recovery. Use Mermaid when it clarifies interactions or boundaries.]
 
-## 3. Interfaces and data
+## 3. Low-level design, interfaces, and data
 
-[Describe boundary contracts, producers, consumers, data exchanged, compatibility, and errors. Identify data owners, sources of truth, storage, and relevant retention, deletion, or migration rules.]
+[Describe application modules and their responsibilities, boundary contracts, producers, consumers, data exchanged, compatibility, validation, state transitions, and errors. Identify data owners, sources of truth, storage, and relevant retention, deletion, or migration rules.]
 
-## 4. Quality attributes and operational design
+## 4. Failure and operations review
 
-[Pair quality targets and constraints with mechanisms and agreed checks. Cover deployment, configuration, observability, recovery, rollout, migration or compatibility sequencing, and rollback as relevant.]
+[Pair quality targets and constraints with mechanisms and agreed checks. Record relevant failure scenarios, the expected behavior, and how to verify it. Cover deployment, configuration, observability, recovery, rollout, migration or compatibility sequencing, and rollback as relevant.]
 
 ## 5. PRD coverage
 
@@ -36,4 +36,4 @@ Document routine design choices in the relevant sections. When an ADR exists for
 
 - **Decision index** - [Link each relevant ADR and summarize its design implication. If there are none, state that briefly.]
 - **Assumptions and risks** — [State what could change the design, the impact, and agreed checks or mitigations.]
-- **Open questions** — [List unresolved choices or gaps, their impact, implementation blockers, and agreed next steps. State when there are no known blockers.]
+- **Open questions** - [List unresolved choices or gaps, their impact, implementation blockers, and when an answer is needed. State when there are no known blockers.]
