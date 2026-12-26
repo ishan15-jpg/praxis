@@ -9,6 +9,8 @@ Read applicable project instructions, relevant requirements or defect evidence, 
 
 Choose the path based on the deliverable and existing commitments. Resume a coordinated plan with the detailed workflow even when only one issue remains.
 
+When filing issues on either path, keep each approved prerequisite and its start condition in the dependent issue body. For every prerequisite represented by a GitHub issue, also set and verify the native **Blocked by** relationship using the [dependency filing steps](references/task-and-issue-reference.md#record-github-dependencies).
+
 ## Existing ready issue
 
 Confirm its repository, scope, observable criteria, prerequisites, ownership, and any human action. Reuse the issue and report its readiness for [implementation](../implement-issue/SKILL.md). Clarify missing behavior with the developer. Check linked PRs before scheduling completed or active work.
