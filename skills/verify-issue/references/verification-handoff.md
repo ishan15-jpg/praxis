@@ -1,13 +1,13 @@
 # Verification handoff template
 
-The implementer fills this out for each verification request and sends it as the verifier's brief. Use repository-relative paths for project files and identify the local repository separately. Keep the brief to source references and facts needed to reproduce the checks. Leave implementation rationale, self-check results, and secret values out. Mark conditional fields as not applicable when they have no bearing on the issue.
+The requester fills this out for each verification request and sends it as the verifier's brief. Use repository-relative paths for project files and identify the local repository separately. Keep the brief to source references and facts needed to reproduce the checks. Leave implementation rationale, self-check results, and secret values out. Mark conditional fields as not applicable when they have no bearing on the issue.
 
 ```markdown
 ## Pre-PR verification request
 
 - **Repository** [GitHub owner/repository and absolute path to an accessible local checkout where both commits can be resolved before the branch is pushed]
 - **Issue** [GitHub issue URL and task ID if one exists]
-- **Approved scope and acceptance criteria** [Issue section or criterion IDs, plus the applicable SPEC.md and TASK.md paths or sections]
+- **Approved scope and acceptance criteria** [For a standalone issue, cite its criteria directly, e.g. #42, acceptance criteria 1–3. For a coordinated task, also cite its task ID and the applicable SPEC.md and TASK.md sections]
 - **Candidate commit** [Full commit SHA]
 - **Intended PR base** [Base branch or ref and full checked base commit SHA]
 - **Instructions** [Applicable AGENTS.md files and routed Git, coding, and verification instructions]

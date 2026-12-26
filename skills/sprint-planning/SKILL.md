@@ -1,15 +1,26 @@
 ---
 name: sprint-planning
-description: Use when the developer asks to plan or revise the current or upcoming sprint. Agree on one feature or bug fix, an observable goal, and milestones, then save the approved plan to docs/ROADMAP.md.
+description: Select one sprint outcome, reuse or file an approved GitHub issue, or plan dependent work across multiple PRs.
 ---
 
-# Plan a sprint
+# Plan the next deliverable
 
-1. **Check readiness.** Resolve project paths from `AGENTS.md` if present. Read the approved PRD, the existing roadmap (default `docs/ROADMAP.md`), and shared `PROJECT_STATE.md` when available. Inspect related GitHub issues, PRs, architecture, ADRs, or stack decisions only if they affect readiness, sequencing, or feasibility. Verify actual outcomes and carryover before marking past milestones complete. A PR handoff confirms only the project's handoff point. Ask a few focused questions at a time about outcome, priority, capacity, and timing. Use available dates and estimates.
-2. **Keep decisions in scope.** Use existing requirements, design, and technology decisions to assess sprint impact. Explain the impact of open questions and direct the developer to [problem planning](../problem-planning/SKILL.md) for requirement changes, [technical discussion](../technical-discussion/SKILL.md) for design, or [technology discussion](../technology-discussion/SKILL.md) for technology choices. Defer blocked items until resolved or choose another ready item.
-3. **Agree on one commitment.** Propose one observable goal tied to approved scope or current project needs. Recommend exactly one feature or bug fix that can achieve it within capacity. For an oversized feature, agree on its highest-priority demonstrable slice within approved scope that fits as the sole commitment. Agree on the remaining slices' ranking and list them highest first under **Next and deferred** or the roadmap equivalent. For an oversized fix, propose a demonstrable slice of that fix. If a request or active sprint has multiple items, agree on one and record the others as future candidates or deferrals.
-4. **Agree on evidence and get approval.** Sequence milestones by dependency for the committed item alone. Give each observable completion evidence, any required review, merge, or acceptance, and unresolved prerequisites. When a separate feature or fix is a prerequisite, commit to that prerequisite instead or defer the blocked item. Present the goal, item, milestones, dependencies, deferrals, and ranked future slices together. Resolve open planning questions with the developer and obtain explicit approval before saving.
-5. **Save and verify.** Read the [roadmap template](references/roadmap-template.md) when drafting. For a new roadmap, default to `docs/ROADMAP.md` relative to the repository root and create the parent directory if needed. Update an existing roadmap in place, preserving relevant future plans, prior outcomes, and unrelated content. On rollover, summarize observed outcomes and agreed carryover. Keep active work actionable and future plans coarse. Verify relative links, exactly one committed item, checkable milestone evidence, and the agreed ordering of remaining feature slices.
-6. **Hand off.** Report the saved path, goal, committed item, scope reference, prerequisites, and next step. Identify what is ready for feature planning or link the issue or defect report for bug-fix implementation. If no item is ready, report the blocking decision or prerequisite. If writes are blocked, show the proposed changes and mark the save pending.
+Read applicable project instructions, relevant requirements or defect evidence, and current commitments. Check the roadmap and shared state when available. Inspect related issues and PRs for existing work, dependencies, and carryover. Agree on one observable goal within capacity. Keep later items coarse and rank deferred slices. Route material product changes to [problem planning](../problem-planning/SKILL.md) and consequential design or tool decisions to [technical discussion](../technical-discussion/SKILL.md).
 
-Limit work to sprint planning discussion, read-only inspection, and the roadmap update. Route feature specification and task breakdown to feature planning, and issue execution to implementation.
+Choose the path based on the deliverable and existing commitments. Resume a coordinated plan with the detailed workflow even when only one issue remains.
+
+## Existing ready issue
+
+Confirm its repository, scope, observable criteria, prerequisites, ownership, and any human action. Reuse the issue and report its readiness for [implementation](../implement-issue/SKILL.md). Clarify missing behavior with the developer. Check linked PRs before scheduling completed or active work.
+
+## One reviewable PR
+
+Use the GitHub issue as the sprint record. Honor an existing roadmap commitment or project requirement to track the sprint there. Keep any roadmap entry short and link the issue. Use a checklist for implementation steps. Separate feature files and a task classifier are optional for this path.
+
+Draft the outcome, scope and exclusions, observable acceptance criteria, checks, prerequisites, and any human action and its timing. Confirm the target repository and its issue conventions, including applicable triage metadata. Search existing open and closed issues for the same work. Present the exact proposed issue, repository, and metadata for one approval before filing. Reuse a confirmed match. After an uncertain filing result, reconcile on GitHub before retrying. If the match remains uncertain, report it. Verify the issue link and metadata, then hand the issue to the developer for implementation.
+
+## Coordinated work across PRs
+
+Choose this path for independently deliverable outcomes or prerequisites that need separate PRs. Agree on the goal, milestones, completion evidence, dependencies, and deferred items. Verify past outcomes and carryover using actual issue and PR state. Save the approved roadmap using the [roadmap template](references/roadmap-template.md), preserving existing paths and unrelated plans. Default to `docs/ROADMAP.md` for a new roadmap.
+
+Follow the [coordinated planning guide](references/coordinated-planning.md) in this session to resume or prepare the spec, agree on boundaries, classify tasks, and file approved issues. Report ready issues, dependencies, and blockers. Stop at the issue handoff.

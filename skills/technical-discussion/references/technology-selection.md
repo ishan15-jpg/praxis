@@ -1,13 +1,8 @@
----
-name: technology-discussion
-description: Compare and select implementation tools such as programming languages, frameworks, and databases for a project. Recommend simple, feasible options, capture choices in docs/TECH_STACK.md, and write ADRs for consequential technology choices. System design belongs to technical-discussion.
----
-
 ## Set the selection scope
 
 Clarify what the project needs to implement and which technology choices the developer wants to discuss. Read relevant project files, approved requirements, and existing design decisions when available. Use them to identify must-haves, existing tools, deployment constraints, and team experience. Ask about missing criteria only when they could change the comparison.
 
-Compare technologies against the capabilities the project needs. For example, compare database types and products against the project's access patterns, transaction needs, and operating constraints. Leave schemas, component boundaries, service communication, and deployment topology to the agent handling [technical discussion](../technical-discussion/SKILL.md). If a choice depends on an unresolved design question, give a conditional comparison and capture the question and its effect on the choice for that agent. Continue with independent choices.
+Compare technologies against the capabilities the project needs. For example, compare database types and products against the project's access patterns, transaction needs, and operating constraints. Leave schemas, component boundaries, service communication, and deployment topology to the agent handling [technical discussion](../SKILL.md). If a choice depends on an unresolved design question, give a conditional comparison and capture the question and its effect on the choice for that agent. Continue with independent choices.
 
 ## Compare viable options
 
@@ -27,7 +22,7 @@ Save the ADR under the repository's `docs/adr/` directory using the existing nam
 
 ## Summarize the technology stack
 
-When the developer wraps up or asks to capture the current discussion, read the bundled [technology stack template](references/tech-stack-reference.md). Use its headings, table columns, and status definitions to create or update `docs/TECH_STACK.md` in the target repository. Create `docs/` if needed.
+If the architecture document already captures the choice, link any consequential ADR there. Maintain a separate stack summary when the project uses one, the developer requests it, or the choice needs a durable home outside an architecture document. When writing the summary, read the bundled [technology stack template](tech-stack-reference.md). Use its headings, table columns, and status definitions to create or update `docs/TECH_STACK.md` in the target repository. Create `docs/` if needed.
 
 - For a new document, fill in the implementation outcome and decision criteria, then replace the placeholder rows with one row per technology or tool discussed for each purpose. Add categories as needed and remove unused placeholders.
 - For an existing document, read it first. Update matching rows for the same technology and purpose in place, and add rows for newly discussed options. Preserve existing entries, rationale, decision links, and unrelated content.

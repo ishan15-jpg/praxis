@@ -5,6 +5,8 @@ description: Discuss and define a new project or a feature for an existing proje
 
 ## Define the product
 
+Use this workflow for a new product or a material change in product scope. A routine bug with agreed expected behavior can proceed from its ready GitHub issue directly to [implementation](../implement-issue/SKILL.md).
+
 First read the [PRD reference](references/prd-reference.md) so you know how to document the outcome.
 
 Limit work to product discussion and read-only inspection until the approved PRD save. Route architecture decisions to [Technical discussion](../technical-discussion/SKILL.md). Keep implementation out of the session.

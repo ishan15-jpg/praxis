@@ -16,6 +16,8 @@ Keep all project document links below when scaffolding `AGENTS.md`. Create an em
 
 For a new project, leave the other linked planning documents uncreated until their respective workflows produce them. For an existing project, link to those documents in place and preserve their contents during scaffolding.
 
+For a standalone issue, read the GitHub issue for scope, acceptance criteria, and human gates. Use the feature files below for coordinated work. A technology choice may be documented in the architecture or its linked ADR.
+
 Read the sources that exist and apply to the work. If a decision depends on information in a missing or empty document, surface that gap before making the decision.
 
 | When | Read |

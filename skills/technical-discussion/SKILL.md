@@ -1,7 +1,9 @@
 ---
 name: technical-discussion
-description: Pair with the developer to compare simple technical solutions for an approved docs/PRD.md and document the developer's architecture decisions and trade-offs.
+description: Discuss architecture or select technologies, compare options, and document consequential decisions.
 ---
+
+For a standalone language, framework, database, or tooling decision, follow [technology selection](references/technology-selection.md) directly. Use the four-phase review below for architecture work.
 
 ## Start from the approved PRD
 
@@ -30,7 +32,7 @@ Follow the phases in order and carry confirmed decisions forward. Use the decisi
 
 ## Bring technology choices into the conversation
 
-When a technology choice materially affects the current design, or the developer asks to compare, choose, or record tools, read and follow [technology discussion](../technology-discussion/SKILL.md) in the same conversation. Carry forward the current phase, design question, requirements, constraints, and confirmed decisions. During that discussion, use the technology skill's rules for developer selection, `docs/TECH_STACK.md`, and consequential ADRs. Use one ADR per consequential decision and link to it from both documents where relevant.
+When a technology choice materially affects the current design, or the developer asks to compare, choose, or record tools, read and follow [technology selection](references/technology-selection.md) in the same conversation. Carry forward the current phase, design question, requirements, constraints, and confirmed decisions. During that discussion, use the reference's guidance on developer selection, optional stack documentation, and consequential ADRs. Use one ADR per consequential decision and link to it from both documents where relevant.
 
 When the technology discussion ends, resume the current architecture phase with the confirmed choice or open question. If the choice stays open, continue independent design work and resolve it before closing any phase whose design depends on it.
 

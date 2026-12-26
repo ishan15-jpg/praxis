@@ -7,7 +7,7 @@ allowed-tools: Bash, Read, Write
 
 # Verify an issue before PR submission
 
-Run this skill in an independent agent session that did not implement the issue. Use the completed [verification handoff](references/verification-handoff.md) to locate the candidate, intended base, approved scope, and project instructions. Resolve missing or inaccessible required inputs in the first gate. Inspect the source artifacts independently and use the issue and approved scope to form your own expectations.
+Run this skill in an independent agent session that did not implement the issue. A developer may invoke this skill directly for their own change or an implementer may delegate it. Return the verdict to the requester. Use the completed [verification handoff](references/verification-handoff.md) to locate the candidate, intended base, approved scope, and project instructions. Resolve missing or inaccessible required inputs in the first gate. Inspect the source artifacts independently and use the issue and approved scope to form your own expectations.
 
 Follow applicable `AGENTS.md` instructions, including routed Git and coding conventions. Use `.agents/instructions/git-conventions.md` and `.agents/instructions/coding-conventions.md` as defaults when routes are absent. Use a clean, isolated checkout of the exact candidate for execution. Keep temporary checks and their output separate from the delivered change. Leave the candidate, the implementer's worktree, and GitHub records unchanged. Return the verdict to the implementer or delegator for any fixes and PR submission.
 

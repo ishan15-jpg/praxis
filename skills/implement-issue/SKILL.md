@@ -15,7 +15,7 @@ Each agent reads applicable `AGENTS.md` files and follows their routes. Read and
 
 - Check assignments, branches, worktrees, and PRs before editing. Confirm one owner. Resume your assignment if safe. Preserve others’ work and ownership unless transfer is agreed.
 
-- Use the issue's classification to identify task-specific gates. Confirm approval before the named task action. Request required human intervention and verify its result before crossing that gate. Continue permitted independent work. Apply repository-wide publishing and merging permissions to every issue, including agent-only issues. Resolve material scope, ownership, prerequisite, or gate conflicts before affected work.
+- For a standalone issue, use its agreed scope, observable criteria, prerequisites, and stated human actions directly. Separate feature files and a classification are optional. For a coordinated task, use its approved classification and plan to identify task-specific gates. Confirm approval before the named task action. Request required human intervention and verify its result before crossing that gate. Continue permitted independent work. Apply repository-wide publishing and merging permissions to every issue, including agent-only issues. Resolve material scope, ownership, prerequisite, or gate conflicts before affected work.
 
 ## Implement the issue
 
