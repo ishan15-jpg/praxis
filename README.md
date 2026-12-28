@@ -65,6 +65,50 @@ Commit `.claude/settings.json` to share the project setting. Each collaborator r
 
 In the target repository, run `/praxis:setup-project new project` or `/praxis:setup-project existing project`. You can also select a skill from the command menu.
 
+## Update an existing install to `v2.0.0`
+
+The [`v2.0.0` GitHub tag](https://github.com/ishan15-jpg/praxis/tree/v2.0.0) contains six skills. `technical-discussion` includes technology selection, and `sprint-planning` includes feature planning. Both `v0.1.2` and `v2.0.0` declare plugin version `0.1.2`, so check the available skills to confirm the upgrade. The deployment skills are available in [this checkout](#try-the-current-checkout).
+
+### Update Codex
+
+For either scope, open `~/.codex/config.toml` and set `ref = "v2.0.0"` under `[marketplaces.ishan-praxis]`. Keep the existing `source` and `source_type`.
+
+- **User scope:** Keep `enabled = true` under `[plugins."praxis@ishan-praxis"]` in `~/.codex/config.toml`. Run the commands below from any folder.
+- **Project scope:** Keep `enabled = false` in `~/.codex/config.toml` and `enabled = true` in the target repository's `.codex/config.toml`. Run the commands below from the root of that trusted project.
+
+```sh
+codex plugin marketplace upgrade ishan-praxis
+codex plugin list --marketplace ishan-praxis --json
+```
+
+Start a new Codex session in the project where Praxis is enabled. The skill picker should list six Praxis skills, including `praxis:sprint-planning` and `praxis:technical-discussion`.
+
+### Update Claude Code
+
+For either scope, open `~/.claude/settings.json` and change `extraKnownMarketplaces.ishan-praxis.source.ref` to `"v2.0.0"`. Then refresh the registered marketplace.
+
+```sh
+claude plugin marketplace add ishan15-jpg/praxis@v2.0.0
+```
+
+Claude Code's `plugin update` treats the two snapshots as the same version. Reinstall at your existing scope using one of the following command pairs.
+
+**User scope.** Run from any folder.
+
+```sh
+claude plugin uninstall praxis@ishan-praxis --scope user --keep-data
+claude plugin install praxis@ishan-praxis --scope user
+```
+
+**Project scope.** Run from the target repository's root. Each collaborator with a project-scoped install runs this in their own checkout.
+
+```sh
+claude plugin uninstall praxis@ishan-praxis --scope project --keep-data
+claude plugin install praxis@ishan-praxis --scope project
+```
+
+Start a new Claude Code session and check that the command menu includes `/praxis:sprint-planning` and `/praxis:technical-discussion`. Feature planning and technology selection are part of those skills in this snapshot.
+
 ## Recommended workflow
 
 For a normal sprint, invoke `sprint-planning` and then `implement-issue`. The implementing agent requests an independent review.
